@@ -23,17 +23,18 @@
       <!-- NAVBAR -->
       <nav class="navbar navbar-expand-lg bg-black" data-bs-theme="dark">
         <div class="container-fluid p-0">
-          <a
-            class="navbar-brand col-4 col-sm-3 col-md-1"
-            href="www.netflix.com"
-          >
-            <img
-              src="./assets/netflix_logo.png"
-              alt="netflix_logo"
-              class="img-fluid"
-            />
-          </a>
-          <button
+          <div class="row justify-content-between">
+            <a
+              class="navbar-brand col-4 col-sm-3 col-md-2 col-lg-1 m-0 p-0 ps-lg-3"
+              href="www.netflix.com"
+            >
+              <img
+                src="./assets/netflix_logo.png"
+                alt="netflix_logo"
+                class="img-fluid"
+              />
+            </a>
+            <!-- <button
             class="navbar-toggler"
             type="button"
             data-bs-toggle="collapse"
@@ -43,53 +44,63 @@
             aria-label="Toggle navigation"
           >
             <span class="navbar-toggler-icon"></span>
-          </button>
-          <div
-            class="collapse navbar-collapse ps-2 ps-lg-0 d-flex align-items-center justify-content-between"
-            id="navbarSupportedContent"
-          >
-            <ul class="navbar-nav me-auto mb-2 mb-lg-0">
-              <li class="nav-item">
-                <a class="nav-link active" aria-current="page" href="#">Home</a>
-              </li>
-              <li class="nav-item">
-                <a class="nav-link fw-bold text-white" href="#">TV Shows</a>
-              </li>
-              <li class="nav-item">
-                <a class="nav-link text-white" href="#">Movies</a>
-              </li>
-              <li class="nav-item">
-                <a class="nav-link text-white" href="#">Recently Added</a>
-              </li>
-              <li class="nav-item">
-                <a class="nav-link text-white" href="#">My List</a>
-              </li>
-            </ul>
+          </button> -->
             <div
-              class="row text-end align-items-end align-items-lg-center pe-4 w-25 w-lg-25 justify-content-end px-lg-0 text-lg-center flex-column flex-lg-row g-3 g-lg-0 text-white"
+              class="col-lg-11 ps-3 ps-lg-0 d-flex align-items-center justify-content-between"
+              id="navbarSupportedContent"
             >
-              <i class="fas fa-search col-6 col-lg-2"></i>
-              <p class="fw-bold mb-0 col-6 col-lg-2">KIDS</p>
-              <i class="fas fa-bell col-6 col-lg-2"></i>
-              <div class="dropdown col-6 col-lg-2 p-0">
-                <button
-                  class="dropdown-toggle p-0 border-0 w-100 w-lg-50 pe-4 bg-black"
-                  type="button"
-                  data-bs-toggle="dropdown"
-                  aria-expanded="false"
-                >
-                  <img src="./assets/avatar.png" alt="avatar" class="w-100" />
-                </button>
+              <ul class="navbar-nav me-auto mb-2 mb-lg-0 me-3">
+                <li class="nav-item">
+                  <a class="nav-link active" aria-current="page" href="#"
+                    >Home</a
+                  >
+                </li>
+                <li class="nav-item">
+                  <a class="nav-link fw-bold text-white" href="#">TV Shows</a>
+                </li>
+                <li class="nav-item">
+                  <a class="nav-link text-white" href="#">Movies</a>
+                </li>
+                <li class="nav-item">
+                  <a class="nav-link text-white" href="#">Recently Added</a>
+                </li>
+                <li class="nav-item">
+                  <a class="nav-link text-white" href="#">My List</a>
+                </li>
+              </ul>
+              <div
+                class="row align-items-start align-items-lg-center pe-4 w-25 w-lg-25 justify-content-end px-lg-0 text-lg-center flex-column flex-lg-row g-3 g-lg-0 text-white flex-nowrap"
+              >
+                <i class="fas fa-search col-6 col-lg-2"></i>
+                <p class="fw-bold mb-0 col-6 col-lg-2">KIDS</p>
+                <i class="fas fa-bell col-6 col-lg-2"></i>
+                <div class="dropdown col-6 col-lg-2 p-0">
+                  <button
+                    class="dropdown-toggle p-0 border-0 w-100 w-lg-50 pe-4 bg-black"
+                    type="button"
+                    data-bs-toggle="dropdown"
+                    aria-expanded="false"
+                  >
+                    <img
+                      src="./assets/avatar.png"
+                      alt="avatar"
+                      class="w-100"
+                      style="min-width: 30px"
+                    />
+                  </button>
 
-                <ul class="dropdown-menu">
-                  <li>
-                    <a class="dropdown-item" href="./profile.html">Profile</a>
-                  </li>
-                  <li><a class="dropdown-item" href="#">Ciaone</a></li>
-                  <li>
-                    <a class="dropdown-item" href="./settings.html">Settings</a>
-                  </li>
-                </ul>
+                  <ul class="dropdown-menu">
+                    <li>
+                      <a class="dropdown-item" href="./profile.html">Profile</a>
+                    </li>
+                    <li><a class="dropdown-item" href="#">Ciaone</a></li>
+                    <li>
+                      <a class="dropdown-item" href="./settings.html"
+                        >Settings</a
+                      >
+                    </li>
+                  </ul>
+                </div>
               </div>
             </div>
           </div>
@@ -1612,7 +1623,83 @@
         </div>
       </div>
     </main>
-    <footer></footer>
+    <footer class="mt-5">
+      <div
+        class="container-fluid d-flex flex-column align-items-center justify-content-center"
+      >
+        <div id="socials-icons-row" class="row w-75 text-secondary">
+          <div
+            class="col-12 col-md-6 col-lg-4 d-flex gap-2 fs-3 justify-content-between"
+          >
+            <i class="fab fa-facebook-square"></i>
+            <i class="fab fa-instagram"></i>
+            <i class="fab fa-twitter"></i>
+            <i class="fab fa-youtube"></i>
+          </div>
+        </div>
+        <div id="links-row" class="row mt-3 w-75">
+          <div class="col-12 col-md-6 col-lg-3 d-flex flex-column">
+            <a href="#" class="text-secondary text-decoration-none">
+              <p>Audio and Subtitles</p>
+            </a>
+            <a href="#" class="text-secondary text-decoration-none">
+              <p>Media Center</p>
+            </a>
+            <a href="#" class="text-secondary text-decoration-none">
+              <p>Privacy</p>
+            </a>
+            <a href="#" class="text-secondary text-decoration-none">
+              <p>Contact Us</p>
+            </a>
+          </div>
+          <div class="col-12 col-md-6 col-lg-3 d-flex flex-column">
+            <a href="#" class="text-secondary text-decoration-none">
+              <p>Audio Descriptions</p>
+            </a>
+            <a href="#" class="text-secondary text-decoration-none">
+              <p>Investor Relations</p>
+            </a>
+            <a href="#" class="text-secondary text-decoration-none">
+              <p>Legal Notices</p>
+            </a>
+          </div>
+          <div class="col-12 col-md-6 col-lg-3 d-flex flex-column">
+            <a href="#" class="text-secondary text-decoration-none">
+              <p>Help Center</p>
+            </a>
+            <a href="#" class="text-secondary text-decoration-none">
+              <p>Jobs</p>
+            </a>
+            <a href="#" class="text-secondary text-decoration-none">
+              <p>Cookie Preferences</p>
+            </a>
+          </div>
+          <div class="col-12 col-md-6 col-lg-3 d-flex flex-column">
+            <a href="#" class="text-secondary text-decoration-none">
+              <p>Gift Cards</p>
+            </a>
+            <a href="#" class="text-secondary text-decoration-none">
+              <p>Terms of Use</p>
+            </a>
+            <a href="#" class="text-secondary text-decoration-none">
+              <p>Corporate Information</p>
+            </a>
+          </div>
+        </div>
+        <div id="btn-row" class="row w-75 mt-3">
+          <div class="col-12 col-md-6 col-lg-3">
+            <button type="button" class="btn btn-outline-secondary rounded-0">
+              Service Code
+            </button>
+          </div>
+        </div>
+        <div id="commercial-row" class="row w-75 mt-3 text-secondary">
+          <div class="col-12 col-md-6">
+            <p>© 1997-2019 Netflix, Inc. {i-0d3541de541s132562io2}</p>
+          </div>
+        </div>
+      </div>
+    </footer>
     <script
       src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
       integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
